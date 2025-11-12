@@ -10,6 +10,7 @@ from bson import ObjectId
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_chroma import Chroma
 from pymongo import MongoClient
+from chromadb import HttpClient
 
 
 def connect_mongo(uri: str, db: str, collection: str):
@@ -163,11 +164,22 @@ def main():
 
     # Connect to ChromaDB
     print(f"Connecting to ChromaDB: {args.chroma_collection} (persist dir: {args.chroma_persist_dir})")
-    vector_store = Chroma(
-        collection_name=args.chroma_collection,
-        embedding_function=embeddings,
-        persist_directory=args.chroma_persist_dir,
-    )
+    host = os.getenv("CHROMA_SERVER_HOST")
+    if host:
+        port = int(os.getenv("CHROMA_SERVER_PORT", "8000"))
+        ssl = os.getenv("CHROMA_SERVER_SSL", "false").lower() in {"1", "true", "yes"}
+        client = HttpClient(host=host, port=port, ssl=ssl)
+        vector_store = Chroma(
+            collection_name=args.chroma_collection,
+            embedding_function=embeddings,
+            client=client,
+        )
+    else:
+        vector_store = Chroma(
+            collection_name=args.chroma_collection,
+            embedding_function=embeddings,
+            persist_directory=args.chroma_persist_dir,
+        )
 
     # Build filter
     mongo_filter = build_mongo_filter(

@@ -100,9 +100,9 @@ def import_csv_to_mongo(
 
 def build_arg_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Import CSV file into MongoDB")
-    p.add_argument("--uri", default="mongodb://localhost:27017", help="MongoDB URI (default: %(default)s)")
-    p.add_argument("--db", default="aimat", help="Database name (default: %(default)s)")
-    p.add_argument("--collection", "-c", default="users", help="Collection name (default: %(default)s)")
+    p.add_argument("--uri", default=os.getenv("MONGO_URI", "mongodb://localhost:27017"), help="MongoDB URI (default: %(default)s)")
+    p.add_argument("--db", default=os.getenv("MONGO_DB", "aimat"), help="Database name (default: %(default)s)")
+    p.add_argument("--collection", "-c", default=os.getenv("MONGO_COLLECTION", "users"), help="Collection name (default: %(default)s)")
     p.add_argument("--file", "-f", default="users.csv", help="CSV file path (default: %(default)s)")
     p.add_argument("--batch-size", type=int, default=1000, help="Batch size (default: %(default)s)")
     p.add_argument("--drop", action="store_true", help="Drop collection before import")

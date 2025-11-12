@@ -1,0 +1,86 @@
+services:
+  mongo:
+    image: mongo:6.0
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: ${MONGO_DB:-aimat}
+    volumes:
+      - mongo_data:/data/db
+
+  chroma:
+    image: ghcr.io/chroma-core/chroma:latest
+    restart: unless-stopped
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    environment:
+      - ALLOW_RESET=TRUE
+      - IS_PERSISTENT=TRUE
+      - CHROMA_SERVER_AUTHN_PROVIDER=""
+
+  app:
+    build:
+      context: .
+      network: host
+    restart: unless-stopped
+    depends_on:
+      - mongo
+      - chroma
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      MONGO_URI: mongodb://mongo:27017/
+      MONGO_DB: ${MONGO_DB:-aimat}
+      MONGO_COLLECTION: ${MONGO_COLLECTION:-users}
+      CHROMA_SERVER_HOST: chroma
+      CHROMA_SERVER_PORT: 8000
+      CHROMA_COLLECTION: ${CHROMA_COLLECTION:-user_embeddings}
+    volumes:
+      - ./:/app
+    ports:
+      - "8000:8000"
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+
+  embeddings:
+    build:
+      context: .
+      network: host
+    profiles: ["manual"]
+    depends_on:
+      - mongo
+      - chroma
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      MONGO_URI: mongodb://mongo:27017/
+      MONGO_DB: ${MONGO_DB:-aimat}
+      MONGO_COLLECTION: ${MONGO_COLLECTION:-users}
+      CHROMA_SERVER_HOST: chroma
+      CHROMA_SERVER_PORT: 8000
+      CHROMA_COLLECTION: ${CHROMA_COLLECTION:-user_embeddings}
+    volumes:
+      - ./:/app
+    entrypoint: ["python", "embeddings.py"]
+
+  frontend:
+    build:
+      context: ./dashboard
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000}
+    depends_on:
+      - app
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000}
+    ports:
+      - "3000:3000"
+
+volumes:
+  mongo_data:
+  chroma_data:

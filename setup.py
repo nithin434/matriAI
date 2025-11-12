@@ -11,6 +11,7 @@ setup(
         "langchain>=0.1.0",
         "langchain-google-genai>=1.0.0",
         "langchain-chroma>=0.1.0",
+        "chromadb>=0.5.0",
         "fastapi>=0.115.0",
         "uvicorn[standard]>=0.30.0",
     ],

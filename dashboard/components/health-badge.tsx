@@ -35,7 +35,7 @@ export default function HealthBadge({ apiUrl }: HealthBadgeProps) {
         className={`w-2 h-2 rounded-full ${status === "healthy" ? "bg-green-500 animate-pulse" : status === "checking" ? "bg-yellow-500 animate-pulse" : "bg-red-500"}`}
       ></div>
       <span className="text-xs font-medium text-muted-foreground capitalize">
-        {status === "checking" ? "Checking..." : status === "healthy" ? "System Healthy" : "Offline"}
+        {status === "checking" ? "Checking..." : status === "healthy" ? "Healthy" : "Offline"}
       </span>
     </div>
   )

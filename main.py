@@ -20,6 +20,8 @@ import time
 from pymongo import MongoClient
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_chroma import Chroma
+import chromadb
+from chromadb.config import Settings
 
 
 # ---------- Config ----------
@@ -49,6 +51,33 @@ mongo_client: MongoClient | None = None
 mongo_coll = None
 embeddings = None
 vector_store: Chroma | None = None
+
+
+def create_vector_store(embedding_fn) -> Chroma:
+    host = os.getenv("CHROMA_SERVER_HOST")
+    if host:
+        port = int(os.getenv("CHROMA_SERVER_PORT", "8000"))
+        ssl = os.getenv("CHROMA_SERVER_SSL", "false").lower() in {"1", "true", "yes"}
+        # Use the older Client API with FastAPI implementation to avoid auth issues
+        settings = Settings(
+            chroma_api_impl="chromadb.api.fastapi.FastAPI",
+            chroma_server_host=host,
+            chroma_server_http_port=port,
+            chroma_server_ssl_enabled=ssl,
+            anonymized_telemetry=False,
+        )
+        client = chromadb.Client(settings)
+        
+        return Chroma(
+            collection_name=CHROMA_COLLECTION,
+            embedding_function=embedding_fn,
+            client=client,
+        )
+    return Chroma(
+        collection_name=CHROMA_COLLECTION,
+        embedding_function=embedding_fn,
+        persist_directory=CHROMA_DIR,
+    )
 
 
 # ---------- Schemas ----------
@@ -213,11 +242,7 @@ def on_startup():
     mongo_coll = mongo_client[MONGO_DB][MONGO_COLLECTION]
 
     embeddings = GoogleGenerativeAIEmbeddings(model=EMBED_MODEL, google_api_key=api_key)
-    vector_store = Chroma(
-        collection_name=CHROMA_COLLECTION,
-        embedding_function=embeddings,
-        persist_directory=CHROMA_DIR,
-    )
+    vector_store = create_vector_store(embeddings)
 
 
 @app.on_event("shutdown")
@@ -315,4 +340,3 @@ def match(
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
-

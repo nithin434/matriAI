@@ -8,6 +8,7 @@ import os
 from typing import List
 
 import chromadb
+from chromadb import HttpClient
 from pymongo import MongoClient
 
 CHROMA_DIR = os.getenv("CHROMA_PERSIST_DIR", "chroma_db")
@@ -18,7 +19,13 @@ MONGO_COLLECTION = os.getenv("MONGO_COLLECTION", "users")
 
 
 def get_chroma_count() -> int:
-    client = chromadb.PersistentClient(path=CHROMA_DIR)
+    host = os.getenv("CHROMA_SERVER_HOST")
+    if host:
+        port = int(os.getenv("CHROMA_SERVER_PORT", "8000"))
+        ssl = os.getenv("CHROMA_SERVER_SSL", "false").lower() in {"1", "true", "yes"}
+        client = HttpClient(host=host, port=port, ssl=ssl)
+    else:
+        client = chromadb.PersistentClient(path=CHROMA_DIR)
     try:
         coll = client.get_collection(CHROMA_COLLECTION)
     except Exception:

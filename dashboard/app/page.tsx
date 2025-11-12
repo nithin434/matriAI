@@ -8,7 +8,7 @@ import AIReviewPanel from "@/components/ai-review-panel"
 import CandidatesList from "@/components/candidates-list"
 import HealthBadge from "@/components/health-badge"
 
-const API_BASE_URL = "http://46.62.128.84:8000"
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000"
 
 interface Match {
   _id: string
@@ -44,7 +44,7 @@ export default function Home() {
   useEffect(() => {
     const checkHealth = async () => {
       try {
-        const response = await fetch(`http://localhost:3000/health`)
+        const response = await fetch(`${API_BASE_URL}/health`)
         if (!response.ok) {
           console.warn("[v0] API health check failed")
         }
@@ -53,7 +53,7 @@ export default function Home() {
       }
     }
     checkHealth()
-  }, [])
+  }, [API_BASE_URL])
 
   const handleSearch = async (params: SearchParams) => {
     setSearchParams(params)

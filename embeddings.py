@@ -7,10 +7,12 @@ import os
 import time
 from typing import Any, Dict, List
 
-from langchain.docstore.document import Document
+from langchain_core.documents import Document
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_chroma import Chroma
 from pymongo import MongoClient
+import chromadb
+from chromadb.config import Settings
 
 
 def connect_mongo(uri: str, db: str, collection: str):
@@ -38,6 +40,7 @@ def process_and_sync(
     fields: List[str],
     batch_size: int,
     limit: int,
+    sleep_time: float = 0.1,
 ) -> int:
     """
     Read users from MongoDB, create documents, add to Milvus.
@@ -52,6 +55,7 @@ def process_and_sync(
     print(f"Processing {total} users")
     
     processed = 0
+    start_time = time.time()
     cursor = mongo_coll.find(query)
     if limit > 0:
         cursor = cursor.limit(limit)
@@ -73,9 +77,13 @@ def process_and_sync(
         if len(batch_docs) >= batch_size:
             vector_store.add_documents(batch_docs)
             processed += len(batch_docs)
-            print(f"Progress: {processed}/{total} ({100*processed/total:.1f}%)")
+            elapsed = time.time() - start_time
+            rate = processed / elapsed if elapsed > 0 else 0
+            eta = (total - processed) / rate if rate > 0 else 0
+            print(f"Progress: {processed}/{total} ({100*processed/total:.1f}%) - {rate:.1f} docs/sec - ETA: {eta/60:.1f} min")
             batch_docs = []
-            time.sleep(0.5)  # Rate limiting
+            if sleep_time > 0:
+                time.sleep(sleep_time)  # Rate limiting
     
     if batch_docs:
         vector_store.add_documents(batch_docs)
@@ -87,17 +95,18 @@ def process_and_sync(
 
 def build_arg_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Generate embeddings and sync to Milvus with LangChain")
-    p.add_argument("--mongo-uri", default="mongodb://localhost:27017", help="MongoDB URI (default: %(default)s)")
-    p.add_argument("--mongo-db", default="aimat", help="MongoDB database (default: %(default)s)")
-    p.add_argument("--mongo-collection", default="users", help="MongoDB collection (default: %(default)s)")
+    p.add_argument("--mongo-uri", default=os.getenv("MONGO_URI", "mongodb://localhost:27017"), help="MongoDB URI (default: %(default)s)")
+    p.add_argument("--mongo-db", default=os.getenv("MONGO_DB", "aimat"), help="MongoDB database (default: %(default)s)")
+    p.add_argument("--mongo-collection", default=os.getenv("MONGO_COLLECTION", "users"), help="MongoDB collection (default: %(default)s)")
     p.add_argument("--chroma-persist-dir", default="chroma_db", help="ChromaDB persist directory (default: %(default)s)")
-    p.add_argument("--chroma-collection", default="user_embeddings", help="ChromaDB collection (default: %(default)s)")
+    p.add_argument("--chroma-collection", default=os.getenv("CHROMA_COLLECTION", "user_embeddings"), help="ChromaDB collection (default: %(default)s)")
     p.add_argument("--milvus-port", default="19530", help="Milvus port (default: %(default)s)")
     p.add_argument("--milvus-collection", default="user_embeddings", help="Milvus collection (default: %(default)s)")
     p.add_argument("--fields", nargs="+", default=["Age", "Gender", "Marital_Status", "Caste", "Sect", "State"],
                    help="Fields for embedding text (default: %(default)s)")
-    p.add_argument("--batch-size", type=int, default=100, help="Batch size (default: %(default)s)")
+    p.add_argument("--batch-size", type=int, default=500, help="Batch size for processing (default: %(default)s)")
     p.add_argument("--limit", type=int, default=0, help="Limit users (0=all, default: %(default)s)")
+    p.add_argument("--sleep", type=float, default=0.05, help="Sleep time between batches in seconds (default: %(default)s)")
     return p
 
 
@@ -122,11 +131,30 @@ def main():
     
     # Connect to ChromaDB
     print(f"Connecting to ChromaDB: {args.chroma_collection} (persist dir: {args.chroma_persist_dir})")
-    vector_store = Chroma(
-        collection_name=args.chroma_collection,
-        embedding_function=embeddings,
-        persist_directory=args.chroma_persist_dir,
-    )
+    host = os.getenv("CHROMA_SERVER_HOST")
+    if host:
+        port = int(os.getenv("CHROMA_SERVER_PORT", "8000"))
+        ssl = os.getenv("CHROMA_SERVER_SSL", "false").lower() in {"1", "true", "yes"}
+        # Use the older Client API with FastAPI implementation to avoid auth issues
+        settings = Settings(
+            chroma_api_impl="chromadb.api.fastapi.FastAPI",
+            chroma_server_host=host,
+            chroma_server_http_port=port,
+            chroma_server_ssl_enabled=ssl,
+            anonymized_telemetry=False,
+        )
+        client = chromadb.Client(settings)
+        vector_store = Chroma(
+            collection_name=args.chroma_collection,
+            embedding_function=embeddings,
+            client=client,
+        )
+    else:
+        vector_store = Chroma(
+            collection_name=args.chroma_collection,
+            embedding_function=embeddings,
+            persist_directory=args.chroma_persist_dir,
+        )
     
     
     try:
@@ -138,6 +166,7 @@ def main():
             fields=args.fields,
             batch_size=args.batch_size,
             limit=args.limit,
+            sleep_time=args.sleep,
         )
         
         elapsed = time.time() - start
