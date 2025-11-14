@@ -188,7 +188,18 @@ def hybrid_search(
     if not candidate_ids:
         return [], 0
 
+    # Limit candidates to prevent excessive processing time
+    MAX_CANDIDATES = 2000
+    total_candidates = len(candidate_ids)
+    
+    if len(candidate_ids) > MAX_CANDIDATES:
+        # Random sample for better diversity
+        import random
+        candidate_ids = random.sample(candidate_ids, MAX_CANDIDATES)
+
     MAX_IN = 900
+    # Request more results per chunk to get better matches
+    chunk_k = min(top_k * 3, 100)
 
     def _chunked(seq, n):
         for i in range(0, len(seq), n):
@@ -198,16 +209,16 @@ def hybrid_search(
     if len(candidate_ids) <= MAX_IN:
         docs_scores = vector_store.similarity_search_with_score(
             query_text,
-            k=min(top_k, len(candidate_ids)),
+            k=min(top_k * 2, len(candidate_ids)),
             filter={"user_id": {"$in": candidate_ids}},
         )
-        docs = [d for d, _ in docs_scores]
+        docs = [d for d, _ in docs_scores[:top_k]]
     else:
         best_by_user: Dict[str, tuple] = {}
         for chunk in _chunked(candidate_ids, MAX_IN):
             part = vector_store.similarity_search_with_score(
                 query_text,
-                k=min(top_k, len(chunk)),
+                k=min(chunk_k, len(chunk)),
                 filter={"user_id": {"$in": chunk}},
             )
             for doc, score in part:
@@ -228,7 +239,7 @@ def hybrid_search(
                 u = serialize_user(u)
                 u["content"] = doc.page_content
                 results.append(u)
-    return results, len(candidate_ids)
+    return results, total_candidates
 
 @app.on_event("startup")
 def on_startup():
