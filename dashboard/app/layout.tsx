@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: "MatriAI - Premium Matchmaking",
   description: "AI-powered matrimonial matching with intelligent compatibility analysis",
   generator: "v0.app",
+  viewport: "width=device-width, initial-scale=1, maximum-scale=5",
 }
 
 export default function RootLayout({

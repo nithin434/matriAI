@@ -143,10 +143,10 @@ export default function SearchPreferencesForm({ onSearch, onClear, apiUrl }: Sea
 
   if (showRegister) {
     return (
-      <form onSubmit={handleRegisterUser} className="p-6 space-y-6">
+      <form onSubmit={handleRegisterUser} className="p-4 sm:p-6 space-y-4 sm:space-y-6">
         <div>
-          <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
-            <span className="w-1 h-6 bg-accent rounded-full"></span>
+          <h3 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4 flex items-center gap-2">
+            <span className="w-1 h-5 sm:h-6 bg-accent rounded-full"></span>
             Register Profile
           </h3>
         </div>
@@ -250,10 +250,10 @@ export default function SearchPreferencesForm({ onSearch, onClear, apiUrl }: Sea
   }
 
   return (
-    <form onSubmit={handleSubmit} className="p-6 space-y-6">
+    <form onSubmit={handleSubmit} className="p-4 sm:p-6 space-y-4 sm:space-y-6">
       <div>
-        <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
-          <span className="w-1 h-6 bg-accent rounded-full"></span>
+        <h3 className="text-base sm:text-lg font-semibold mb-3 sm:mb-4 flex items-center gap-2">
+          <span className="w-1 h-5 sm:h-6 bg-accent rounded-full"></span>
           Search Preferences
         </h3>
       </div>
@@ -274,8 +274,8 @@ export default function SearchPreferencesForm({ onSearch, onClear, apiUrl }: Sea
       </div>
 
       {/* Same Gender Toggle */}
-      <div className="flex items-center justify-between p-3 rounded-lg bg-muted/30 border border-border/50">
-        <label className="text-sm font-medium">Match same gender</label>
+      <div className="flex items-center justify-between p-2.5 sm:p-3 rounded-lg bg-muted/30 border border-border/50">
+        <label className="text-xs sm:text-sm font-medium">Match same gender</label>
         <input
           type="checkbox"
           name="same_gender"
@@ -372,7 +372,7 @@ export default function SearchPreferencesForm({ onSearch, onClear, apiUrl }: Sea
           value={formData.preference}
           onChange={handleChange}
           placeholder="Describe your ideal partner..."
-          className="min-h-24 resize-none"
+          className="min-h-20 sm:min-h-24 resize-none text-sm"
         />
       </div>
 

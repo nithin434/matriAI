@@ -124,54 +124,54 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground">
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md transition-smooth">
-        <div className="flex items-center justify-between px-6 py-4">
-          <div className="flex items-center gap-3">
-            <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-accent/10 border border-accent/20">
-              <Heart className="w-5 h-5 text-accent" />
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4">
+          <div className="flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-accent/10 border border-accent/20">
+              <Heart className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
             </div>
-            <h1 className="text-2xl font-bold tracking-tight">MatriAI</h1>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight">MatriAI</h1>
           </div>
           <HealthBadge apiUrl={API_BASE_URL} />
         </div>
       </header>
 
       {/* Main Content */}
-      <div className="flex h-[calc(100vh-73px)]">
+      <div className="flex flex-col lg:flex-row lg:h-[calc(100vh-73px)]">
         {/* Left Sidebar - Search Preferences */}
-        <aside className="w-80 border-r border-border bg-card/50 overflow-y-auto">
+        <aside className="w-full lg:w-80 border-b lg:border-b-0 lg:border-r border-border bg-card/50 overflow-y-auto lg:max-h-[calc(100vh-73px)]">
           <SearchPreferencesForm onSearch={handleSearch} onClear={handleClear} apiUrl={API_BASE_URL} />
         </aside>
 
         {/* Center - Match Results */}
         <main className="flex-1 overflow-y-auto">
-          <div className="p-6 space-y-6">
+          <div className="p-4 sm:p-6 space-y-4 sm:space-y-6">
             {/* Error State */}
             {error && (
-              <div className="flex items-center gap-3 p-4 rounded-lg bg-destructive/10 border border-destructive/20 text-destructive animate-fadeInUp">
-                <AlertCircle className="w-5 h-5 flex-shrink-0" />
-                <p className="text-sm">{error}</p>
+              <div className="flex items-center gap-2 sm:gap-3 p-3 sm:p-4 rounded-lg bg-destructive/10 border border-destructive/20 text-destructive animate-fadeInUp">
+                <AlertCircle className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
+                <p className="text-xs sm:text-sm">{error}</p>
               </div>
             )}
 
             {/* Loading State */}
             {loading && (
-              <div className="flex flex-col items-center justify-center py-16 gap-4">
-                <div className="relative w-12 h-12">
-                  <Loader2 className="w-12 h-12 text-accent animate-spin" />
+              <div className="flex flex-col items-center justify-center py-12 sm:py-16 gap-3 sm:gap-4">
+                <div className="relative w-10 h-10 sm:w-12 sm:h-12">
+                  <Loader2 className="w-10 h-10 sm:w-12 sm:h-12 text-accent animate-spin" />
                 </div>
-                <p className="text-muted-foreground">Finding your perfect matches...</p>
+                <p className="text-sm sm:text-base text-muted-foreground">Finding your perfect matches...</p>
               </div>
             )}
 
             {/* Empty State */}
             {!loading && matches.length === 0 && !error && (
-              <div className="flex flex-col items-center justify-center py-16 gap-4">
-                <div className="w-16 h-16 rounded-full bg-muted/30 flex items-center justify-center">
-                  <Users className="w-8 h-8 text-muted-foreground" />
+              <div className="flex flex-col items-center justify-center py-12 sm:py-16 gap-3 sm:gap-4">
+                <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-muted/30 flex items-center justify-center">
+                  <Users className="w-6 h-6 sm:w-8 sm:h-8 text-muted-foreground" />
                 </div>
-                <div className="text-center">
-                  <p className="text-lg font-medium">No matches yet</p>
-                  <p className="text-sm text-muted-foreground">Adjust your preferences to find compatible matches</p>
+                <div className="text-center px-4">
+                  <p className="text-base sm:text-lg font-medium">No matches yet</p>
+                  <p className="text-xs sm:text-sm text-muted-foreground">Adjust your preferences to find compatible matches</p>
                 </div>
               </div>
             )}
@@ -180,14 +180,14 @@ export default function Home() {
             {!loading && topMatches.length > 0 && (
               <>
                 {/* Top Matches Comparison */}
-                <div className="space-y-4">
+                <div className="space-y-3 sm:space-y-4">
                   <div className="flex items-center gap-2">
-                    <Search className="w-5 h-5 text-accent" />
-                    <h2 className="text-lg font-semibold">Top Matches</h2>
-                    <span className="text-sm text-muted-foreground">({totalCandidates} candidates)</span>
+                    <Search className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
+                    <h2 className="text-base sm:text-lg font-semibold">Top Matches</h2>
+                    <span className="text-xs sm:text-sm text-muted-foreground">({totalCandidates} candidates)</span>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
                     {topMatches.map((match, idx) => (
                       <MatchCard key={match._id} match={match} rank={idx + 1} isTop={idx === 0} />
                     ))}
@@ -205,7 +205,7 @@ export default function Home() {
 
         {/* Right Sidebar - Candidates List */}
         {!loading && matches.length > 0 && (
-          <aside className="w-72 border-l border-border bg-card/50 overflow-y-auto">
+          <aside className="w-full lg:w-72 border-t lg:border-t-0 lg:border-l border-border bg-card/50 overflow-y-auto lg:max-h-[calc(100vh-73px)]">
             <CandidatesList candidates={allCandidates} />
           </aside>
         )}

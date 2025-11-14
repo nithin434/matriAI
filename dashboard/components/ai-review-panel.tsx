@@ -52,20 +52,20 @@ export default function AIReviewPanel({ match1, match2, userPreferences }: AIRev
   return (
     <div className="rounded-lg border border-accent/30 bg-gradient-to-br from-card to-card/50 overflow-hidden animate-fadeInUp">
       {/* Header */}
-      <div className="px-6 py-4 border-b border-accent/20 bg-accent/5">
+      <div className="px-4 sm:px-6 py-3 sm:py-4 border-b border-accent/20 bg-accent/5">
         <div className="flex items-center gap-2">
-          <Sparkles className="w-5 h-5 text-accent" />
-          <h3 className="text-lg font-semibold">AI Compatibility Review</h3>
+          <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
+          <h3 className="text-base sm:text-lg font-semibold">AI Compatibility Review</h3>
         </div>
       </div>
 
       {/* Content */}
-      <div className="p-6 space-y-6">
+      <div className="p-4 sm:p-6 space-y-4 sm:space-y-6">
         {/* Compatibility Score */}
-        <div className="space-y-3">
+        <div className="space-y-2 sm:space-y-3">
           <div className="flex items-center justify-between">
-            <span className="text-sm font-medium text-muted-foreground">Overall Compatibility</span>
-            <span className="text-3xl font-bold text-accent">{compatibilityScore}%</span>
+            <span className="text-xs sm:text-sm font-medium text-muted-foreground">Overall Compatibility</span>
+            <span className="text-2xl sm:text-3xl font-bold text-accent">{compatibilityScore}%</span>
           </div>
           <div className="w-full h-2 rounded-full bg-muted/30 overflow-hidden">
             <div
@@ -76,14 +76,14 @@ export default function AIReviewPanel({ match1, match2, userPreferences }: AIRev
         </div>
 
         {/* Key Reasons */}
-        <div className="space-y-3">
-          <h4 className="text-sm font-semibold flex items-center gap-2">
-            <TrendingUp className="w-4 h-4 text-accent" />
+        <div className="space-y-2 sm:space-y-3">
+          <h4 className="text-xs sm:text-sm font-semibold flex items-center gap-2">
+            <TrendingUp className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-accent" />
             Key Compatibility Factors
           </h4>
-          <ul className="space-y-2">
+          <ul className="space-y-1.5 sm:space-y-2">
             {reasons.slice(0, 4).map((reason, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-sm">
+              <li key={idx} className="flex items-start gap-2 sm:gap-3 text-xs sm:text-sm">
                 <span className="w-1.5 h-1.5 rounded-full bg-accent mt-1.5 flex-shrink-0"></span>
                 <span className="text-foreground/80">{reason}</span>
               </li>
@@ -92,9 +92,9 @@ export default function AIReviewPanel({ match1, match2, userPreferences }: AIRev
         </div>
 
         {/* Summary */}
-        <div className="p-4 rounded-lg bg-muted/20 border border-border/50 space-y-2">
+        <div className="p-3 sm:p-4 rounded-lg bg-muted/20 border border-border/50 space-y-1.5 sm:space-y-2">
           <p className="text-xs font-semibold text-accent uppercase tracking-wide">Summary</p>
-          <p className="text-sm text-foreground/80 leading-relaxed">
+          <p className="text-xs sm:text-sm text-foreground/80 leading-relaxed">
             {match1 && match2
               ? `These matches show strong compatibility with a ${compatibilityScore}% score. Both profiles align well on key factors including location, background, and life stage. Consider reaching out to explore further.`
               : "AI analysis will appear once matches are loaded."}
@@ -102,7 +102,7 @@ export default function AIReviewPanel({ match1, match2, userPreferences }: AIRev
         </div>
 
         {/* Action */}
-        <button className="w-full py-3 px-4 rounded-lg bg-accent/10 hover:bg-accent/20 text-accent font-medium transition-smooth border border-accent/20 hover:border-accent/40">
+        <button className="w-full py-2.5 sm:py-3 px-4 rounded-lg bg-accent/10 hover:bg-accent/20 text-accent font-medium text-sm transition-smooth border border-accent/20 hover:border-accent/40">
           View Detailed Analysis
         </button>
       </div>

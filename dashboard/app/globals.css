@@ -124,6 +124,13 @@
   body {
     @apply bg-background text-foreground;
   }
+  
+  /* Ensure touch targets are properly sized on mobile */
+  @media (max-width: 640px) {
+    button, a, input, select, textarea {
+      min-height: 44px;
+    }
+  }
 }
 
 /* Premium animations */
