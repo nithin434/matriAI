@@ -1,0 +1,403 @@
+[00:00:02.364] Server  LOG      ✓ Ready in 1698ms
+[00:00:05.222] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:00:05.223] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:00:05.224] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:00:05.224] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:00:06.393] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:00:06.393] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:00:06.394] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:00:06.395] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:00:06.447] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.834] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:06.834] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:06.834] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765227090933}
+[00:00:06.834] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 0
+[00:00:06.834] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:00:06.834] Browser LOG     [Suggestions] Current matches count: 0
+[00:00:06.834] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:00:06.834] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:00:06.834] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 0
+[00:00:06.834] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:00:06.834] Browser LOG     [Suggestions] Current matches count: 0
+[00:00:06.834] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:00:06.834] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:00:09.841] Browser WARN    [v0] Health check failed: {}
+[00:00:09.841] Browser ERROR   [Suggestions] Fetch error: {}
+[00:00:09.841] Browser WARN    [v0] Cannot connect to API at http://localhost:8000
+[00:00:11.835] Browser ERROR   [Suggestions] Fetch error: {}
+[00:00:39.835] Browser WARN    [v0] Health check failed: {}
+[00:01:09.843] Browser WARN    [v0] Health check failed: {}
+[00:01:39.831] Browser WARN    [v0] Health check failed: {}
+[00:02:09.838] Browser WARN    [v0] Health check failed: {}
+[00:02:39.840] Browser WARN    [v0] Health check failed: {}
+[00:03:09.835] Browser WARN    [v0] Health check failed: {}
+[00:04:26.029] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:04:26.030] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:04:26.031] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:04:26.032] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:04:26.940] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:04:26.940] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap
+Hint: It looks like this error was TLS-related. Try enabling system TLS certificates with NEXT_TURBOPACK_EXPERIMENTAL_USE_SYSTEM_TLS_CERTS=1 as an environment variable, or set experimental.turbopackUseSystemTlsCerts in your next.config.js file.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:04:26.941] Server  WARN     ⚠ [next]/internal/font/google/geist_a7695b8e.module.css
+next/font: warning:
+Failed to download `Geist` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a7695b8e.module.css
+    [next]/internal/font/google/geist_a7695b8e.js
+    ./app/layout.tsx
+
+
+[00:04:26.942] Server  WARN     ⚠ [next]/internal/font/google/geist_mono_354fc78.module.css
+next/font: warning:
+Failed to download `Geist Mono` from Google Fonts. Using fallback font instead.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_354fc78.module.css
+    [next]/internal/font/google/geist_mono_354fc78.js
+    ./app/layout.tsx
+
+
+[00:04:27.267] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:27.445] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="dark">
+                          <body
+                            className="font-sans antialiased bg-background text-foreground"
+-                           cz-shortcut-listen="true"
+-                           data-new-gr-c-s-check-loaded="14.1265.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:04:27.620] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:04:27.620] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:04:27.620] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765227351778}
+[00:04:27.620] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 0
+[00:04:27.620] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:04:27.620] Browser LOG     [Suggestions] Current matches count: 0
+[00:04:27.620] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:04:27.620] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:04:27.620] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 0
+[00:04:27.620] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:04:27.620] Browser LOG     [Suggestions] Current matches count: 0
+[00:04:27.620] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:04:27.620] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:04:29.970] Browser WARN    [v0] Health check failed: {}
+[00:04:29.970] Browser ERROR   [Suggestions] Fetch error: {}
+[00:04:30.185] Browser WARN    [v0] Cannot connect to API at http://localhost:8000
+[00:04:36.458] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:04:36.458] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.35,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:04:36.458] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:04:36.458] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:04:36.458] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94"]
+[00:04:43.292] Browser LOG     [Suggestions] Manual refresh requested
+[00:04:43.292] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:04:43.292] Browser LOG     [Suggestions] Current matches count: 0
+[00:04:43.292] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:04:43.292] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:04:46.844] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:04:46.844] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.35,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:04:46.844] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:04:46.844] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:04:46.844] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94"]
+[00:04:46.844] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:04:46.844] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:04:46.844] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:04:46.844] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:05:28.924] Browser LOG     [v0] Fetching matches from: http://localhost:8000/match?gender=Male&age_tolerance=5&min_age=22&max_age=32&top_k=10
+[00:05:57.225] Browser LOG     [v0] Matches received: 10
+[00:05:57.225] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 10
+[00:05:57.225] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:05:57.225] Browser LOG     [Suggestions] Current matches count: 10
+[00:05:57.225] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:05:57.225] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:05:57.225] Browser LOG     [Suggestions] useEffect triggered, refreshKey: 10
+[00:05:57.225] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:05:57.225] Browser LOG     [Suggestions] Current matches count: 10
+[00:05:57.225] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:05:57.225] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:06:00.538] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:06:00.538] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.35,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:06:00.538] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:06:00.538] Browser LOG     [Suggestions] Showing different profiles from main results: 15
+[00:06:00.538] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:06:00.538] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94"]
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.538] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.793] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.793] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.793] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:00.793] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:02.753] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:02.753] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:02.753] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:02.753] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:02.753] Browser LOG     [Analytics] Tracked view: 68f0f41279fbc919b7df96af 1.933 seconds
+[00:06:03.007] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:06:03.007] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.35,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:06:03.007] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:06:03.007] Browser LOG     [Suggestions] Showing different profiles from main results: 15
+[00:06:03.007] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:06:03.007] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94"]
+[00:06:03.007] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:03.007] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:03.007] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:03.007] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:06.076] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:06.076] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:06.076] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:06.076] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:07.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:07.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:07.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:07.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:15.273] Browser LOG     [Suggestions] User interested in: 68f0f41179fbc919b7dedf94
+[00:06:15.273] Browser LOG     [Suggestions] Tracked like for: 68f0f41179fbc919b7dedf94
+[00:06:15.775] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:06:15.775] Browser LOG     [Suggestions] Current matches count: 10
+[00:06:15.775] Browser LOG     [Suggestions] Interacted profiles count: 0
+[00:06:15.775] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:06:18.631] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:06:18.631] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.928,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:06:18.632] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:06:18.632] Browser LOG     [Suggestions] Showing different profiles from main results: 15
+[00:06:18.632] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:06:18.632] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94","68f0f41179fbc919b7dedf94"]
+[00:06:18.632] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:18.632] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:18.632] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:18.632] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:22.879] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:22.879] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:22.879] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:22.879] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:22.879] Browser LOG     [Analytics] Tracked view: 68f0f41179fbc919b7dedf94 0 seconds
+[00:06:25.891] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:25.891] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:25.891] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:06:25.891] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dedf94
+[00:09:05.632] Browser LOG     [Suggestions] User not interested in: 68f0f41179fbc919b7dedf94
+[00:09:05.632] Browser LOG     [Suggestions] Tracked dislike for: 68f0f41179fbc919b7dedf94
+[00:09:06.139] Browser LOG     [Suggestions] Fetching suggestions for userId: 69371c6838a6025bbfb1a07e
+[00:09:06.139] Browser LOG     [Suggestions] Current matches count: 10
+[00:09:06.139] Browser LOG     [Suggestions] Interacted profiles count: 1
+[00:09:06.139] Browser LOG     [Suggestions] Fetching from: http://localhost:8000/match/advanced?user_id=69371c6838a6025bbfb1a07e&top_k=15
+[00:09:09.315] Browser LOG     [Suggestions] Advanced API returned 15 results
+[00:09:09.315] Browser LOG     [Suggestions] First result: {"Age":29,"Caste":"Other","Gender":"Female","Marital_Status":"Divorced","Member_ID":7600,"Sect":"Sunni","State":"Delhi","_id":"68f0f41179fbc919b7dedf94","behavior_score":1.932,"content":"Age 29, Gender Female, Marital Status Divorced, Caste Other, Sect Sunni, State Delhi"}
+[00:09:09.315] Browser LOG     [Suggestions] Total results before filtering: 15
+[00:09:09.315] Browser LOG     [Suggestions] Interacted profile IDs: ["68f0f41179fbc919b7dedf94"]
+[00:09:09.315] Browser LOG     [Suggestions] After filtering interacted: 8
+[00:09:09.315] Browser LOG     [Suggestions] Showing different profiles from main results: 8
+[00:09:09.315] Browser LOG     [Suggestions] Final suggestions count: 5
+[00:09:09.315] Browser LOG     [Suggestions] Suggestion IDs: ["68f0f41179fbc919b7dee02f","68f0f41179fbc919b7dee02f","68f0f41179fbc919b7dee02f","68f0f41179fbc919b7dee02f","68f0f41179fbc919b7dee02f"]
+[00:09:09.315] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:09.315] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:09.315] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:09.315] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:14.812] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:14.812] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:14.812] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:14.812] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:15.672] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:15.672] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:15.672] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:15.672] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:16.957] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:16.957] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:16.957] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:16.957] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:17.384] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:17.385] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:17.385] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:17.385] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.403] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
+[00:09:18.404] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 68f0f41179fbc919b7dee02f
